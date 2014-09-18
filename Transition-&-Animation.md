@@ -9,6 +9,8 @@ many browsers hardware accelerate animations that don't require repaints, namely
 ## Animation
 ![](http://cdn2.w3cplus.com/sites/default/files/animation-pro.png)
 
+animation-fill-mode: both?
+
 ## Demo
 * [transition](http://jsfiddle.net/lyx551006/d8xw7qv6/1/)  
 * [animation](http://jsfiddle.net/lyx551006/07ttfpLg/4/)
