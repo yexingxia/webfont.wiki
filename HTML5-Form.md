@@ -93,9 +93,42 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
 * 使用title属性来提示用户合法的格式，会出现在提示错误的气泡中
 * [有用的正则](http://html5pattern.com/)
 
+### formnovalidate属性
+避免表单验证，适用于input(submit, image)和button
+* IE&lt;10 & Safari & iOS & Android不支持
+* 主要用于当表单需要保存但不需要验证时
+
+### formaction属性
+为表单指定多种action，适用于input(submit, image)和button
+* IE&lt;10不支持
+* 会覆盖form上的action属性
+
+### formmethod属性
+为表单指定多种提交方式，适用于input(submit, image)和button
+* IE&lt;10不支持
+* 取值："get", "post"
+* 会覆盖form上的method属性
+
+### formtarget属性
+为表单指定多种响应提交的context，适用于input(submit, image)和button
+* IE&lt;10不支持
+* 取值："_blank", "_self", "_parent", "_top"
+* 会覆盖form上的target属性
+
+### formenctype属性
+为表单指定多种提交数据的编码方式，适用于input(submit, image)和button
+* IE&lt;10不支持
+* 取值：
+"application/x-www-form-urlencoded"(default) - special chars in the URL to ASCII HEX values and spaces to '+'
+"multipart/form-data" - no encoding
+"text/plain" - spaces to +
+* 会覆盖form上的enctype属性
+
+###spellcheck属性
+看不出效果？
+
+
 ### email/address/tel/search
-
-
 ```html
 <input id="search1" type="search" list="suggest">
 <datalist id="suggest" class="hide">
@@ -117,6 +150,26 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
 
 ### date/month/week/datetime/datetime_local/time
 * Chrome & Opera能显示日历
+
+### meter
+量表
+* IE & iOS不支持
+* value属性（必填） - 当前有多大，取值范围min ~ max，超出范围的取两侧边界中更相近的那个，没有值则0或min
+* min属性 - 最小值，默认是0
+* max属性 - 最大值，默认是1
+* low属性 - 低临界点，min ~ low 黄色
+* high属性 - 高临界点，low ~ high 绿色； high ~ max 红色
+* optimum属性 - 适宜临界点 没有样式
+* 可以调整宽高
+
+### progress
+进度条
+* IE&lt;10 & iOS&lt;7不支持
+* max属性 - 总共多大
+* value属性 - 当前有多大，取值范围0 ~ max，没有值则显示一直在动的动画效果（IE动画与其它不同）
+* position属性 - 当前百分比，0.0 ~ 1.0之间的float数
+* 可以调整宽高
+
 
 ### validate
 * 默认：根据type校验
