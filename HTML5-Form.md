@@ -25,7 +25,7 @@
 ### email/address/tel/search
 
 ### list属性 & datelist
-* 在input上指定list={datelist id}，达到类似suggest的效果，并且根据输入自动缩小范围
+* 在input上指定list={datelist id}，达到类似select和suggest的效果，并且根据输入自动缩小范围
 * 不支持fallback：隐藏
 
 ```html
@@ -36,7 +36,6 @@
     <option value="fengzai3">fengzai3</option>
 </datalist>
 ```
-
 
 ### number/range
 * Chrome & Opera & Safari能显示特型，但只有Opera能显示值
