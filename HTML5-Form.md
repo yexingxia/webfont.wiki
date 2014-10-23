@@ -131,7 +131,10 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
 
 ## 标签
 
-### email/address/tel/search
+### email/address/tel
+
+###search
+搜索
 ```html
 <input id="search1" type="search" list="suggest">
 <datalist id="suggest" class="hide">
@@ -140,10 +143,24 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
     <option value="fengzai3">fengzai3</option>
 </datalist>
 ```
+* 输入值后右边会有个x
+* results属性，加上这个属性，左侧会出现一个放大镜图标，（不论值是多少）
+* autosave属性
 
 ### number/range
 * Chrome & Opera & Safari能显示特型，但只有Opera能显示值
+* range可以垂直，如下
+```html
+<input type="range" name="grade" orient="vertical"
+  style="width: 20px; height: 200px;
+  -webkit-appearance: slider-vertical;
+  writing-mode: bt-lr;">
+```
 
+### color
+取色
+* IE & iOS不支持
+* 取值：只支持6位十六进制的格式，默认值是#000000
 
 #### output
 实时显示所选值
