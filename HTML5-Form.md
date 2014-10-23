@@ -129,6 +129,7 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
 ###spellcheck属性
 看不出效果？
 
+## 标签
 
 ### email/address/tel/search
 ```html
@@ -146,9 +147,15 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
 
 #### output
 实时显示所选值
+* IE&lt;10不支持
 ```html
-<output onforminput="value=rangedemo.value"></output>
+<form oninput="output.value = (val1.valueAsNumber || 0) * (val2.valueAsNumber || 0)" id=foo>
+  <input type=number name=val1> X 
+  <input type=number name=val2> =
+  <output name=output for="val1 val2" form=foo>0</output>
+</form>
 ```
+* for属性：要加入计算的标签的id列表，多个用空格分隔
 
 ### date/month/week/datetime/datetime_local/time
 * Chrome & Opera能显示日历
