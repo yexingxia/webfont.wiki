@@ -1,8 +1,10 @@
-## [教程](http://www.wufoo.com/html5/example/)  
-## [兼容性](http://www.wufoo.com/html5/#javascript-testing)
+[教程](http://www.wufoo.com/html5/example/)  
+[兼容性](http://www.wufoo.com/html5/#javascript-testing)
 
 不如js的地方：
 需要等到表单提交时才能进行校验，并且只显示第一个错误信息
+
+## 属性
 
 ### placeholder属性  
 没有值时显示，一旦有值就隐藏，适用于input(text, search, url, tel, email, password and number)、textarea  
@@ -168,7 +170,7 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
 * max属性 - 总共多大
 * value属性 - 当前有多大，取值范围0 ~ max，没有值则显示一直在动的动画效果（IE动画与其它不同）
 * position属性 - 当前百分比，0.0 ~ 1.0之间的float数
-* 可以调整宽高
+* 可以调整宽
 
 
 ### validate
