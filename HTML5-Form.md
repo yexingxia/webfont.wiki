@@ -1,3 +1,6 @@
+## [教程](http://www.wufoo.com/html5/example/)  
+## [兼容性](http://www.wufoo.com/html5/#javascript-testing)
+
 ### placeholder属性  
 适用于input、textarea  
 * IE&lt;10 & Opera Mini不支持      
