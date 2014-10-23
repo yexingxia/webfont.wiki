@@ -40,6 +40,8 @@
 ### number/range
 * Chrome & Opera & Safari能显示特型，但只有Opera能显示值
 
+#### min/max/step属性
+
 #### output
 实时显示所选值
 ```html
