@@ -88,6 +88,7 @@ color                      IE&lt;10、Safari、FF、IE、iOS、Android不支持
     color: #f00;
 }
 ```
+http://stackoverflow.com/questions/22148080/an-invalid-form-control-with-name-is-not-focusable
 ### pattern属性
 给输入值提供正则校验，适用于input(text, search, url, tel, email, password)
 * IE&lt;10 & Safari & iOS & Android不支持
