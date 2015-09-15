@@ -5,4 +5,7 @@
 * encodeURI不编码字符有82个：!，#，$，&，'，(，)，*，+，,，-，.，/，:，;，=，?，@，_，~，0-9，a-z，A-Z
 * encodeURIComponent不编码字符有71个：!， '，(，)，*，-，.，_，~，0-9，a-z，A-Z
 
+关联数组 就是对象
+有一点需要注意：var arr = [1,2,3]; arr['a'] = 'a'; arr.length == 3
+
 [webkit 属性大全](http://ued.ctrip.com/webkitcss/index.html)
